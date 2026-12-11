@@ -1,14 +1,13 @@
 {
-  "updated_at_utc": "2026-12-10T00:18:54.568653+00:00",
-  "symbols_official": 1953,
-  "symbols_with_indicators": 1950,
-  "symbols_failed": 3,
+  "updated_at_utc": "2026-12-11T02:52:06.686133+00:00",
+  "symbols_official": 1967,
+  "symbols_with_indicators": 1965,
+  "symbols_failed": 2,
   "failed_sample": [
     "7710",
-    "7867",
-    "7856"
+    "7867"
   ],
-  "institution_day": "2026-12-09",
+  "institution_day": "2026-12-10",
   "sources": [
     "TWSE STOCK_DAY_ALL",
     "TPEx daily quotes",
