@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23T16:50:32.175609+00:00",
-  "symbols_official": 1957,
-  "symbols_with_indicators": 1951,
+  "updated_at_utc": "2026-12-24T16:44:39.395090+00:00",
+  "symbols_official": 1092,
+  "symbols_with_indicators": 1086,
   "symbols_failed": 6,
   "failed_sample": [
     "7710",
@@ -11,10 +11,9 @@
     "7901",
     "8058"
   ],
-  "institution_day": "2026-12-23",
+  "institution_day": "2026-12-24",
   "sources": [
     "TWSE STOCK_DAY_ALL",
-    "TPEx daily quotes",
     "Yahoo Finance historical adjusted prices",
     "TWSE T86 institutional flow"
   ],
